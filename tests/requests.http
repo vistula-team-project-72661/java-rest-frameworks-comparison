@@ -1,0 +1,37 @@
+### Task API - the same requests for every framework.
+### Change @port: 8081 Spring Boot, 8082 Quarkus, 8083 Micronaut, 8084 Javalin.
+@port = 8081
+@base = http://localhost:{{port}}/api/tasks
+
+### All tasks
+GET {{base}}
+
+### Only open tasks
+GET {{base}}?completed=false
+
+### Task by id
+GET {{base}}/1
+
+### Create (201)
+POST {{base}}
+Content-Type: application/json
+
+{"title": "Prepare slides", "description": "A04 presentation", "completed": false}
+
+### Update (200)
+PUT {{base}}/2
+Content-Type: application/json
+
+{"title": "Compare Java frameworks", "description": "done", "completed": true}
+
+### Delete (204)
+DELETE {{base}}/3
+
+### Validation error (400)
+POST {{base}}
+Content-Type: application/json
+
+{"title": ""}
+
+### Not found (404)
+GET {{base}}/999

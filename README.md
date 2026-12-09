@@ -16,7 +16,7 @@ Both team members ran all four projects, reviewed each other's code and checked 
 ## Links
 
 - GitHub repository: https://github.com/vistula-team-project-72661/java-rest-frameworks-comparison
-- YouTube recording: _add the YouTube link after upload_
+- YouTube recording: https://youtu.be/x3DfZZNnO40
 - PowerPoint: [presentation.pptx](presentation.pptx) (editable, with full speaker notes)
 - PDF copy: [presentation.pdf](presentation.pdf)
 
